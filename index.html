@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taratuga: The Drowsing Labyrinth</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛏️</text></svg>">
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="vignette"></div>
+  <div id="hurt"></div>
+  <div id="floats"></div>
+
+  <div id="hud" hidden>
+    <div id="vitals">
+      <div class="bar hp"><i class="lag"></i><i class="fill"></i></div>
+      <div class="bar st"><i class="fill"></i></div>
+    </div>
+    <div id="compass"><div id="ticks"></div></div>
+    <div id="stones"></div>
+    <div id="belt">
+      <div id="flask"><svg viewBox="0 0 24 30"><path d="M9 1h6v7l6 10a7 7 0 0 1-6 11H9a7 7 0 0 1-6-11L9 8z"/></svg><b></b></div>
+      <div id="pickname"></div>
+    </div>
+    <div id="purse"><span>Glimmer</span><b>0</b><em></em></div>
+    <div id="lock"></div>
+    <div id="prompt"></div>
+    <div id="toasts"></div>
+    <div id="boss"><h3></h3><div class="bar"><i class="lag"></i><i class="fill"></i></div></div>
+  </div>
+
+  <div id="area"><h2></h2><p></p></div>
+  <div id="banner"><h1></h1><p></p></div>
+
+  <section id="title" class="screen">
+    <div class="titlebox">
+      <h1>Taratuga</h1>
+      <p class="sub">The Drowsing Labyrinth</p>
+      <p class="lore">Four guardians sleep in the old mine, each holding a heart of stone.
+        Dig out the rare ores, wake the guardians, and forge a better pick at the hearth.</p>
+      <div class="buttons">
+        <button id="continue">Continue</button>
+        <button id="new">New game</button>
+      </div>
+      <dl class="keys"></dl>
+    </div>
+  </section>
+
+  <section id="pause" class="screen" hidden>
+    <div class="panel narrow">
+      <h2>Paused</h2>
+      <dl class="keys"></dl>
+      <div class="buttons"><button id="resume">Resume</button><button id="tocodex">Bestiary</button></div>
+    </div>
+  </section>
+
+  <section id="rest" class="screen" hidden>
+    <div class="panel">
+      <h2>The Hearth</h2>
+      <p class="sub">You are rested. The creatures have wandered back to their places.</p>
+      <p class="purse">Glimmer <b></b></p>
+      <div id="upgrades"></div>
+      <div id="quests"></div>
+      <div class="buttons"><button id="leave">Rise</button></div>
+    </div>
+  </section>
+
+  <section id="codex" class="screen" hidden>
+    <div class="panel wide">
+      <h2>Bestiary</h2>
+      <div id="pages"></div>
+      <div class="buttons"><button id="closecodex">Close</button></div>
+    </div>
+  </section>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
